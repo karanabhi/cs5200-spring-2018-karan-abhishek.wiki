@@ -1,1 +1,3 @@
 Use Case 9:
+
+After the Admin is logged in as admin/admin, the page is redirected to the dashboard page. Here the list of all the doctors, patients and blogs are pre-populated. The search option is on the top right-hand side of every table. One can search the users and blog by the ID, names etc. Possibly everything that the table is populated with. The admin can also download the data by clicking on the PDF, CSV, Excel etc buttons.
